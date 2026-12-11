@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# 编辑/中间产物
+*.xml
+*.tmp
+__pycache__/
+*.pyc
+
+# 本地草稿（不发布）
+drafts/
