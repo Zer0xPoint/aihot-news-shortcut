@@ -19,10 +19,26 @@
 
 ## 安装
 
+**方式一：iCloud 链接（推荐，一键导入）**
+
+<!-- TODO: 维护者在设备「快捷指令」App 内分享本快捷指令，生成 iCloud 链接后填入此处 -->
+iCloud 链接：_（待生成，见下方说明）_
+
+**方式二：直接导入文件**
+
 1. 下载 [`shortcut/AIHOT-Daily-Digest-signed.shortcut`](shortcut/AIHOT-Daily-Digest-signed.shortcut)。
-2. 在 iPhone / iPad / Mac 上打开（AirDrop、隔空投送、iCloud 链接、或邮件附件均可）。
+2. 在 iPhone / iPad / Mac 上打开（AirDrop、隔空投送、邮件附件均可）。
 3. 点「添加快捷指令」。
 4. 首次运行前，确认三个「使用模型」动作的模型为「本机 / On-Device」（本仓库生成时已锁定为本机，一般无需改动）。
+
+### 生成 iCloud 分享链接（维护者）
+
+`.shortcut` 文件的 iCloud 链接需在设备的「快捷指令」App 内生成（命令行无法生成）：
+
+1. 把 `AIHOT-Daily-Digest-signed.shortcut` 导入到任一设备。
+2. 在「快捷指令」App 中长按该快捷指令 →「分享」。
+3. 选择「拷贝 iCloud 链接」，得到形如 `https://www.icloud.com/shortcuts/<ID>` 的链接。
+4. 把链接填入本 README 上方占位处，并 commit。
 
 > 提示：如果设备上已有同名快捷指令，请先删除旧的再导入，否则导入可能被静默跳过。
 
